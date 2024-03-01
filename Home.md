@@ -9,6 +9,6 @@ with a main section text
 
 with a subsection text
 
-#this is another main section
+# this is another main section
 
 with a main section text.
