@@ -42,7 +42,7 @@ In order to label research data with interoperable metadata and to make it avail
 
 # Creating Application Profiles
 
-The [NFDI4Ing Metadata Profile Service](https://profiles.nfdi4ing.de/) was used in this project to create Application Profiles. This service is a no-code application for creating application profiles as [SHACL](https://www.w3.org/TR/shacl/) Shapes, in which terms can be found via a search bar or linked to IRIs of terms via individual entries and corresponding constraints (e.g. data type: number, max: 200) can be defined via dropdowns and input fields. The service also offers the option of displaying the generated application profiles as a graph and as an input form as well as publishing the application profiles.
+The [NFDI4Ing Metadata Profile Service](https://profiles.nfdi4ing.de/) was used in this project to create Application Profiles. This service is a no-code application for creating application profiles as [SHACL](https://www.w3.org/TR/shacl/) Shapes, in which terms can be found via a search bar or linked to IRIs of terms via individual entries and corresponding constraints (e.g. `data type: number`, `max: 200`) can be defined via dropdowns and input fields. The service also offers the option of displaying the generated application profiles as a graph and as an input form as well as publishing the application profiles.
 
 # Creating a Datagraph
 
